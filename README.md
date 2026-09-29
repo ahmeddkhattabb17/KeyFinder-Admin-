@@ -1,18 +1,24 @@
-# KeyFinder Admin
+# KeyFinder's Admin Dashboard
 
-A modern React admin dashboard built for managing and visualizing application data through a structured, responsive interface.
+A modern React admin dashboard frontend designed for structured data management, analytics, and responsive application administration.
 
-## ✨ Features
-- Dashboard overview
-- Data management screens
-- Charts and analytics
-- Responsive sidebar/navigation
-- Reusable React components
-- Redux-based state management
-- API integration
+## Overview
+
+KeyFinder's Admin Dashboard focuses on information-dense interfaces without sacrificing clarity. It demonstrates reusable dashboard components, application state management, data visualization, navigation patterns, and responsive layouts.
+
+## Features
+
+- Dashboard overview and analytics
+- Data management interfaces
+- Charts and visual reporting
+- Responsive sidebar and navigation
+- Reusable UI components
 - Interactive alerts and feedback
+- API integration
+- Responsive desktop and mobile layouts
 
-## 🛠️ Tech Stack
+## Technology
+
 - React 19
 - Vite
 - Tailwind CSS
@@ -23,29 +29,18 @@ A modern React admin dashboard built for managing and visualizing application da
 - Lucide React
 - SweetAlert2
 
-## 🏗️ Architecture
-```text
-React UI
- ├── Pages / Routes
- ├── Reusable Components
- ├── Redux Store
- ├── API Services
- └── Data Visualization
-```
+## Architecture
 
-## 🚀 Getting Started
-```bash
-npm install
-npm run dev
-```
+The frontend separates page-level views, reusable components, application state, and API communication to keep the dashboard maintainable as the product grows.
 
-Production build:
-```bash
-npm run build
-```
+## Development
 
-## 🎯 Portfolio Focus
-Modern React architecture, state management, dashboard UI, charts, responsive design, and scalable frontend organization.
+Install dependencies with `npm install`, then run `npm run dev`. Use `npm run build` for a production build.
 
-## 👤 Author
-Ahmed Khattab — Frontend Developer
+## Portfolio Focus
+
+Modern React architecture, state management, dashboard UI, data visualization, responsive design, and scalable frontend organization.
+
+## Author
+
+**Ahmed Khattab** — Front-End Web Developer
